@@ -1,0 +1,29 @@
+.header{
+    width:auto;
+    height: auto;
+    background-color:rgb(12, 12, 71);
+    color: white;
+    text-align:center;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    font-size: x-small;
+    a:hover{
+        opacity: 1.0;
+        color:rgb(12, 12, 71);
+        background-color:orange;
+    }
+
+}
+.content{
+    background-color: lightgray;
+    height: 300px;
+}
+.box{
+    background-color: rgb(115, 227, 115);
+}
+.dd{
+    color: red;
+}
+.full{
+    background-color: lightgray;
+}

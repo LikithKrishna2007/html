@@ -1,0 +1,21 @@
+div{
+    background-color: black;
+    color: azure;
+    text-align: center;
+}
+
+fieldset{
+background-color:whitesmoke;
+    a{
+        color:black;
+    }
+        margin-bottom: 100px;
+}
+ 
+pre{
+    color: azure;
+}
+
+a{
+    color:white;
+}

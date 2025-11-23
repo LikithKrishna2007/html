@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>operators in js</title>
+    <script>
+        //ctrl+shift+i
+    //operators in js
+    //ARITHMETIC OPERATORS: +,-,*,/,%,++,--,**
+    var n=1;
+    var n1=2;
+    var add=n+n1;
+    console.log("the sum of "+n+"and"+n1+"is:"+add)
+    console.log("the diff of "+n+"and"+n1+"is:"+(n-n1))
+    console.log("the prod of "+n+"and"+n1+"is:"+(n*n1))
+    console.log("the div of "+n+"and"+n1+"is:"+(n/n1))
+    console.log("the mod of "+n+"and"+n1+"is:"+(n%n1))
+
+    //ASSIGNMENT OPERATORS  += , -= , *= , /= , %=
+    var a=1;
+    var b=2;
+    var c=3;
+    var d=4;
+    var e=5;
+    var f=6;
+    var g=7;
+        a+=b;
+       console.log("the updated value of a is :"+a)
+       //takes updated value of a 
+        c-=a;
+        console.log("the updated value of c is :"+c)
+        d*=c
+        console.log("the updated value of d is :"+d) 
+        e/=f
+        console.log("the updated value of e is :"+e)
+        g%=a;
+        console.log("the updated value of g is :"+g)
+
+        //LOGICAL OPERATOR &&,||,!
+        console.log(5>2 && 5<8);
+        console.log(5>2 && 5>8);
+        console.log(5>2 || 5<8);
+        console.log(!(5>2 || 5>8));
+
+        //COMPARISION OPERATORS: >=,<=,==,===,<,>,!=
+        var h=5;
+        var i="5";
+        var j=6
+        console.log(h==i);
+        console.log(h===i);//=== or strict equalto is used to check both value and datatype
+        console.log(h!=i);
+        console.log("the data type of i is:" +typeof i);
+        console.log("the data type of h is:" +typeof h);
+        console.log(h>i);
+        console.log(h<j);
+        console.log(h<=j);
+        console.log(h>=j);
+
+        //STRING OPERATORS  +,
+console.log("hello"+"world");
+var k="likith";
+var l=5;
+console.log(k+" "+l)
+        //ADDITIONAL OPERATORS/TERNARY OPERATOR  (?)???????
+var age=18;
+console.log((age>=18)? "adult":"minor")
+var age2=17;
+console.log((age2>=18)? "adult":"minor")
+//IF ELSE
+    let m=70;
+    if(m>=50){
+         console.log("you passed");
+    }
+    else{
+      console.log("you failed");
+ }
+
+ //IF ELSEIF ELSEIF
+ //var let const
+var s=20;
+if(s>=90){
+    console.log("grade=A");
+}else if(s>=80){
+    console.log("grade=B");
+}else if(s>=70){
+    console.log("grade=C");
+}else{
+    console.log("grade=D");
+}
+
+//SWITCH STATEMENT
+//the vriable can also be string like let a="likith"
+    let day=8;
+    switch(day){
+     case 1:
+         console.log("monday");
+         break;
+      case 2:
+         console.log("tueday");
+         break;
+     case 3:
+            console.log("wednesday");
+            break;
+     case 4:
+            console.log("thursday");
+            break;
+        case 5:
+         console.log("friday");
+            break;
+        case 6:
+            console.log("saturday");
+            break;
+     case 7:
+            console.log("sunday");
+           break;
+     default:
+            console.log("week only has 7days ")
+
+}
+
+//CONTINUE-----goes back to loop
+console.log("if continue used ");
+for(let i=1; i<=5;i++){
+   if(i===3){
+    continue;
+   }
+   console.log(i);
+}
+
+console.log("if break used ");
+//break----stops the loop 
+for(let i=1; i<=5;i++){
+   if(i===3){
+    break;
+   }
+   console.log(i);
+}
+
+//FOR LOOP
+console.log("for loop  used ");
+for(let i=1; i<=5;i++){
+   console.log(i);
+}
+
+//WHILE LOOP
+console.log("WHILE loop used ");
+var w=1;
+while(w<=4){
+    w++;
+    console.log(w);
+      
+}
+//DO WHILE
+//DIFFERENCE BTW WHILE AND DOWHILE IS THAT EVEN IF CONDITION FALSE DO WHILE PRINTS ONCE
+console.log("DIFFERENCE BTW WHILE AND DOWHILE IS THAT EVEN IF CONDITION FALSE DO WHILE PRINTS ONCE")
+console.log("do while used")
+var d=1;
+do{
+    console.log(d);
+    d++;
+}
+while(d<5);""
+console.log(" ");
+
+
+
+//NESTED FOR LOOP
+console.log("nested for loop ")
+for(let i=1;i<=3;i++){
+    for(let j=1;j<=2;j++){
+        console.log("i="+i,"j="+j);
+}
+}
+
+//POPUP-------------------------------------------------
+let res=confirm("are you sure")
+if(res){
+    alert("you selected ok");
+}else{
+    alert("you cancelled");
+
+}
+
+//prompt is used to take user input----------------------
+//inline style as attribute
+
+</script>
+</head>
+<body>
+
+<h1>use inspect then console or ctrl+shif+1</h1>
+
+</body>
+</html>
